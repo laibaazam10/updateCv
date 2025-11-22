@@ -1,0 +1,37 @@
+.my-animation::before {
+    content: '';
+    color: white;
+    font-size: clamp(20px, 5vw, 75px);
+    animation: noice 6s ease-in-out infinite;
+}
+
+.my-animation::after {
+    content: '';
+    color: white;
+    font-size: clamp(20px, 5vw, 75px);
+}
+
+@keyframes noice {
+    0% {
+        content: 'Full Stack Developer.';
+    }
+    25% {
+        content: 'Frontend Developer..';
+    }
+    50% {
+        content: 'Backend Developer';
+    }
+    75% {
+        content: 'Web Developer';
+    }
+    100% {
+        content: '.Net Developer';
+    }
+}
+
+@media (max-width: 480px) {
+    .my-animation::before,
+    .my-animation::after {
+        font-size: clamp(16px, 6vw, 40px);
+    }
+}
